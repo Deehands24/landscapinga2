@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join LandscapingA2 — Get More Landscaping Leads in Ann Arbor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #1a1a2e;
+            line-height: 1.6;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #241b43 0%, #040657 50%, #120b3a 100%);
+            color: white;
+            padding: 80px 20px 60px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            max-width: 700px;
+            margin: 0 auto 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .hero-stat {
+            display: inline-block;
+            background: rgba(33, 41, 112, 0.438);
+            border-radius: 12px;
+            padding: 16px 28px;
+            margin: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-stat .number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .hero-stat .label {
+            font-size: 0.85rem;
+            opacity: 0.85;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Social proof */
+        .social-proof {
+            background: #f8f9fa;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .social-proof p {
+            font-size: 1.1rem;
+            color: #555;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .social-proof strong {
+            color: #221b43;
+        }
+
+        /* Pricing */
+        .pricing {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .pricing h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #09163b;
+        }
+
+        .pricing .subtitle {
+            text-align: center;
+            color: #f1d900;
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            align-items: start;
+        }
+
+        .plan {
+            border: 2px solid #e0e0e0;
+            border-radius: 16px;
+            padding: 36px 28px;
+            position: relative;
+            transition: transform 0.2s, box-shadow 0.2s;
+            background: white;
+        }
+
+        .plan:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .plan.featured {
+            border-color: #fbff00;
+            box-shadow: 0 8px 30px rgba(45, 106, 79, 0.15);
+        }
+
+        .plan.featured::before {
+            content: "MOST POPULAR";
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0b0a42;
+            color: white;
+            padding: 4px 20px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .plan-name {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #1b2243;
+            margin-bottom: 8px;
+        }
+
+        .plan-price {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #1a1a2e;
+            margin-bottom: 4px;
+        }
+
+        .plan-price span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #faf606;
+        }
+
+        .plan-desc {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .plan ul {
+            list-style: none;
+            margin-bottom: 28px;
+        }
+
+        .plan li {
+            padding: 8px 0;
+            padding-left: 28px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .plan li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2e2d6a;
+            font-weight: 700;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.2s;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #fbff0b;
+            border: 2px solid #2D6A4F;
+        }
+
+        .btn-outline:hover {
+            background: #fff175;
+        }
+
+        .btn-primary {
+            background: #201058;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #131446;
+        }
+
+        .btn-dark {
+            background: #1a1a2e;
+            color: white;
+        }
+
+        .btn-dark:hover {
+            background: #2a2a4e;
+        }
+
+        /* Free trial banner */
+        .trial-banner {
+            background: linear-gradient(90deg, #fdfbe3, #ffd903);
+            color: #09095c;
+            text-align: center;
+            padding: 16px 20px;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        /* How it works */
+        .how-it-works {
+            background: #160b53;
+            padding: 80px 20px;
+        }
+
+        .how-it-works h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 50px;
+            color: #e2e61d;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .step {
+            text-align: center;
+        }
+
+        .step-number {
+            display: inline-flex;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #0c1047;
+            color: rgb(238, 255, 0);
+            font-size: 1.5rem;
+            font-weight: 800;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+
+        .step h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: #1c1b43;
+        }
+
+        .step p {
+            color: #4f6b72;
+            font-size: 0.95rem;
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 80px 20px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .faq h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #0e0d42;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+        }
+
+        .faq-item h3 {
+            font-size: 1.05rem;
+            cursor: pointer;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* CTA */
+        .final-cta {
+            background: #131041;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .final-cta h2 {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .final-cta p {
+            opacity: 0.85;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .final-cta .btn-primary {
+            display: inline-block;
+            width: auto;
+            padding: 16px 40px;
+            background: #fffb03;
+            color: #2d2d88;
+            font-size: 1.2rem;
+        }
+
+        .final-cta .btn-primary:hover {
+            background: #FB8500;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #312d6a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="trial-banner">
+        ONLY 5 SPOTS LEFT: SIGN UP FOR PREMIER PLAN TODAY AND GET A FREE WEBSITE BUILT FOR YOUR COMPANY FROM GES
+        DEVELOPMENT
+        <br>Promotion ends if you cancel your premier plan subscription.
+    </div>
+
+    <section class="hero">
+        <h1>Stop Missing Out on Landscaping Leads in Ann Arbor</h1>
+        <p>LandscapingA2 connects homeowners with trusted local landscaping contractors. No website needed — just more jobs in
+            your pipeline.</p>
+        <div>
+            <div class="hero-stat">
+                <span class="number">500+</span>
+                <span class="label">Monthly searches</span>
+            </div>
+            <div class="hero-stat">
+                <span class="number">87% Of leads turn into jobs.</span>
+                <span class="label"> Once you get a lead from us, that is your customer.</span>
+            </div>
+            <div class="hero-stat">
+                <span class="number">5 min</span>
+                <span class="label">Setup time</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <p>Local landscaping contractors are already getting leads through LandscapingA2. <strong>If you're not listed,
+                homeowners can't find you.</strong></p>
+    </section>
+
+    <section class="pricing" id="plans">
+        <h2>Choose Your Plan</h2>
+        <p class="subtitle">Cancel anytime. No contracts. No setup fees.</p>
+        <div class="pricing-grid">
+
+            <!-- PRO -->
+            <div class="plan">
+                <div class="plan-name">Pro</div>
+                <div class="plan-price">$29<span>/month</span></div>
+                <div class="plan-desc">Get found by homeowners searching for landscapers in your area.</div>
+                <ul>
+                    <li>Business profile on LandscapingA2</li>
+                    <li>Appear in local search results</li>
+                    <li>Display services & service area</li>
+                    <li>Customer reviews section</li>
+                    <li>Direct lead inquiries to you</li>
+                </ul>
+                <a href="https://buy.stripe.com/5kQ28q78A5ls9ZV5hL9sk08" class="btn btn-outline">Get Started</a>
+            </div>
+
+            <!-- PREMIER -->
+            <div class="plan featured">
+                <div class="plan-name">Premier</div>
+                <div class="plan-price">$79<span>/month</span></div>
+                <div class="plan-desc">Priority placement and maximum visibility. Most contractors choose this.</div>
+                <ul>
+                    <li>Everything in Pro</li>
+                    <li>Featured priority placement</li>
+                    <li>Photo gallery of your work</li>
+                    <li>Verified contractor badge</li>
+                    <li>Monthly performance report</li>
+                    <li>Your company name featured in our blog articles</li>
+                </ul>
+                <a href="https://buy.stripe.com/14A14m2SkdRYdc74dH9sk09" class="btn btn-primary">Get Started</a>
+            </div>
+
+            <!-- ULTIMATE -->
+            <div class="plan">
+                <div class="plan-name">Ultimate</div>
+                <div class="plan-price">$499<span>/month</span></div>
+                <div class="plan-desc">We run your entire online presence like it's our own business.</div>
+                <ul>
+                    <li>Everything in Premier</li>
+                    <li>Custom website built & hosted</li>
+                    <li>Continuous blog articles</li>
+                    <li>Full marketing campaign</li>
+                    <li>Social media & local SEO</li>
+                    <li>Google Business optimization</li>
+                    <li>Monthly strategy call</li>
+                </ul>
+                <a href="https://buy.stripe.com/fZufZg78A5lsegbfWp9sk0a" class="btn btn-dark">Let's Talk</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Sign Up</h3>
+                <p>Pick your plan and we'll build your profile. Takes about 30 minutes.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Get Found</h3>
+                <p>Homeowners in Ann Arbor search LandscapingA2 when they need a landscaper. Your profile shows up.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Get Leads</h3>
+                <p>Inquiries come straight to you. Close the deal and grow your business.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>Questions? We've Got Answers.</h2>
+
+        <div class="faq-item">
+            <h3>Do I need a website?</h3>
+            <p>Nope! That's the whole point. LandscapingA2 IS your online presence. Homeowners find you directly through
+                us. If you want a website too, our Ultimate plan includes one built for you.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How quickly will I get leads?</h3>
+            <p>Most contractors start seeing inquiries within the first 1-2 weeks. It depends on your area and services,
+                but we actively drive traffic to the platform.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Can I cancel anytime?</h3>
+            <p>Yes. No contracts, no cancellation fees. We earn your business every month.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>What's the free Premier trial?</h3>
+            <p>Sign up for any plan right now and we'll upgrade you to Premier features (priority placement, photo
+                gallery, verified badge) for 3 months at no extra cost. After that, you can keep Premier or drop to Pro.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How many landscapers do you list per area?</h3>
+            <p>We limit the number of contractors per service area to keep lead quality high. The sooner you sign up,
+                the better your positioning.</p>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <h2>Ready to Get More Landscaping Jobs?</h2>
+        <p>Join the Ann Arbor landscapers already growing their business with LandscapingA2.</p>
+        <a href="#plans" class="btn btn-primary">View Plans & Sign Up</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 LandscapingA2.com | A <a href="https://davidgstetler.com">GES Development</a> Property</p>
+        <p style="margin-top: 10px;">Contact us: <a
+                href="mailto:management@landscapinga2.com">management@landscapinga2.com</a></p>
+    </footer>
+
+</body>
+
+</html>
